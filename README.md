@@ -1289,8 +1289,6 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 
 Maintained by [Priyanshu Mundra](https://github.com/heymundraa).
 
-To the extent possible under law, [Tyson Cung](https://github.com/tysoncung) has waived all copyright and related or neighboring rights to this work.
-
 ---
 
 **Star ⭐ this repo if you find it useful! Share with fellow developers!**
