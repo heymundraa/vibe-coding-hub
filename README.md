@@ -1287,6 +1287,8 @@ Contributions welcome! Please read the [contribution guidelines](CONTRIBUTING.md
 - Use cases and success stories.
 - Tutorials and resources.
 
+Maintained by [Priyanshu Mundra](https://github.com/heymundraa).
+
 To the extent possible under law, [Tyson Cung](https://github.com/tysoncung) has waived all copyright and related or neighboring rights to this work.
 
 ---
@@ -1295,4 +1297,4 @@ To the extent possible under law, [Tyson Cung](https://github.com/tysoncung) has
 
 ---
 
-*Last updated: December 14, 2026*
+*Last updated: December 19, 2026*
