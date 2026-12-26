@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **296+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **305+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -1295,4 +1295,4 @@ Maintained by [Priyanshu Mundra](https://github.com/heymundraa).
 
 ---
 
-*Last updated: December 19, 2026*
+*Last updated: December 26, 2026*
