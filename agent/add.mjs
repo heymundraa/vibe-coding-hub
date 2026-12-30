@@ -1,6 +1,6 @@
 // Checks each candidate and adds the good ones to README.md. Nothing from the web is trusted.
 import { readFileSync, writeFileSync } from 'node:fs';
-import { parse } from './readme.mjs';
+import { parse, key } from './readme.mjs';
 
 const MAX = 5;
 let readme = readFileSync('README.md', 'utf8');
@@ -11,13 +11,6 @@ const { sections, entries, count } = parse(readme);
 const clean = (s, max) => String(s).replace(/[\[\]()<>`*|#\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, max);
 const sentence = (s) => (s ? s[0].toUpperCase() + s.slice(1).replace(/[.\s]*$/, '.') : '');
 const bare = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
-
-// GitHub repos are told apart by owner and repo, other products by host.
-function key(url) {
-  const u = new URL(url);
-  const host = u.hostname.replace(/^www\./, '').toLowerCase();
-  return host === 'github.com' ? `${host}/${u.pathname.split('/').slice(1, 3).join('/').toLowerCase()}` : host;
-}
 
 function safeUrl(raw) {
   let u;

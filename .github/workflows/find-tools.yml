@@ -16,13 +16,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      HAS_KEY: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN != '' || secrets.ANTHROPIC_API_KEY != '' }}
+      HAS_KEY: ${{ secrets.GEMINI_API_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Explain how to switch this on
         if: env.HAS_KEY != 'true'
-        run: echo "::warning::Add the CLAUDE_CODE_OAUTH_TOKEN or ANTHROPIC_API_KEY repository secret to switch on daily research."
+        run: echo "::warning::Add the GEMINI_API_KEY repository secret to switch on daily research."
 
       - uses: actions/setup-node@v4
         if: env.HAS_KEY == 'true'
@@ -32,11 +32,9 @@ jobs:
       - name: Research new tools
         if: env.HAS_KEY == 'true'
         env:
-          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: |
-          npm install -g @anthropic-ai/claude-code
-          node agent/research.mjs "$RUNNER_TEMP/candidates.json"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node agent/research.mjs "$RUNNER_TEMP/candidates.json"
 
       - name: Check and add them
         if: env.HAS_KEY == 'true'

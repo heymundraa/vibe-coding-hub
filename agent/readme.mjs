@@ -3,6 +3,13 @@ const SKIP = new Set(['Contents', 'Contributing', 'Related Lists', 'Cost Compari
 
 export const today = () => new Date().toISOString().slice(0, 10);
 
+// GitHub repos are told apart by owner and repo, other products by host.
+export function key(url) {
+  const u = new URL(url);
+  const host = u.hostname.replace(/^www\./, '').toLowerCase();
+  return host === 'github.com' ? `${host}/${u.pathname.split('/').slice(1, 3).join('/').toLowerCase()}` : host;
+}
+
 export function parse(text) {
   const entries = [];
   const sections = [];
