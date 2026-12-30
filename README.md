@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **280+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **279+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -393,11 +393,6 @@ The future of coding is here - AI assistants that understand context, generate c
   - IDE with codebase-aware completion and chat
   - Plugin for JetBrains IDEs
   - Mobile app to monitor and approve agent actions
-
-- [ply2d](https://github.com/danielwh2/ply2d) - Ply2d is a lightweight 2.5D pixel-art engine and coding-agent skill that renders fake-3D sprites on a plain 2D canvas.
-  - Renders shaded, outlined fake-3D sprites on a plain 2D canvas without WebGL
-  - Features zero runtime dependencies and a tiny gzipped renderer size
-  - Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity
 
 ## AI Agents & Autonomous Coding
 
