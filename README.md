@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **296+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **276+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -389,6 +389,11 @@ The future of coding is here - AI assistants that understand context, generate c
   - Stdio bridge for other clients: `npx -y @keenable/mcp` ([MIT repo](https://github.com/keenableai/keenable-mcp))
   - Free key: 100,000 requests/month, then $4 per 1,000
 
+- [Qoder](https://qoder.com/) - Agentic coding platform with an IDE, desktop app, JetBrains plugin, CLI and mobile app for supervising agents.
+  - IDE with codebase-aware completion and chat
+  - Plugin for JetBrains IDEs
+  - Mobile app to monitor and approve agent actions
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
@@ -539,6 +544,24 @@ Tools that can autonomously build apps, implement features, or complete coding t
   - Own OpenAI, Anthropic or Google key on Pro and up, OpenRouter, Groq, Mistral, DeepSeek and more on Business and up
   - On every Taskade plan, Free included
 
+- [Lumo Code](https://proton.me/lumo/code) - Proton's terminal coding agent that edits project files, runs in plan or ask mode, and supports local or hosted models.
+  - macOS, Linux and Windows
+  - GPL-3.0 source on GitHub; not yet buildable outside Proton
+  - Included in paid Lumo plans; needs an API key from Lumo or another provider
+  - MCP connections, diff review and local models via Ollama or LM Studio
+
+- [Sakana Code](https://sakana.ai/code/) - Sakana AI's coding agent with a CLI and desktop app that runs in local projects with three permission modes.
+  - CLI for macOS and Linux; desktop app for macOS
+  - Core and CLI under Apache 2.0
+  - App and CLI are free; model usage is pay-as-you-go
+  - Labelled Early Access
+
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) - Nous Research's agent with a terminal UI, desktop app, persistent memory, subagents and MCP support.
+  - MIT licence
+  - macOS, Linux and Windows, plus mobile apps
+  - Works with multiple model providers
+  - Runs commands locally, in Docker, over SSH or in cloud sandboxes
+
 ## Browser Automation & UI Agents
 
 AI agents that can interact with websites, automate UI tasks, and perform web-based actions.
@@ -669,6 +692,12 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Self-healing tests
   - Smart locators
   - Fast execution
+
+- [TestSprite](https://www.testsprite.com/) - Testing agent that writes and runs frontend and backend end-to-end tests from plain-language requirements.
+  - MCP server for Claude Code, Cursor, VS Code and others
+  - Apache 2.0 CLI and GitHub Actions gate
+  - Free tier with 150 credits per month
+  - Tests export as Playwright code
 
 ## AI Refactoring
 
@@ -1295,4 +1324,4 @@ Maintained by [Priyanshu Mundra](https://github.com/heymundraa).
 
 ---
 
-*Last updated: December 19, 2026*
+*Last updated: December 30, 2026*
