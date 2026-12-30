@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **276+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **280+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -394,6 +394,11 @@ The future of coding is here - AI assistants that understand context, generate c
   - Plugin for JetBrains IDEs
   - Mobile app to monitor and approve agent actions
 
+- [ply2d](https://github.com/danielwh2/ply2d) - Ply2d is a lightweight 2.5D pixel-art engine and coding-agent skill that renders fake-3D sprites on a plain 2D canvas.
+  - Renders shaded, outlined fake-3D sprites on a plain 2D canvas without WebGL
+  - Features zero runtime dependencies and a tiny gzipped renderer size
+  - Includes drop-in adapters for React, Godot 4, Phaser 3, and Unity
+
 ## AI Agents & Autonomous Coding
 
 Tools that can autonomously build apps, implement features, or complete coding tasks with minimal human intervention.
@@ -663,6 +668,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Command-line tool `logbrew` with JSON output for agents
   - Free tier with 100k errors and 50 GB of logs a month, no card needed
 
+- [fast-anything](https://github.com/EL4CTEO/fast-anything) - Fast Anything profiles slow commands, tests fixes in a private copy, and shows diffs, time saved, and memory costs.
+  - Profiles runs, tests changes in a private copy, and shows the diff, time saved, and memory cost
+  - Includes a CLI, an MCP server, and a plugin for coding agents
+  - Offers a guided menu accessed via the fast-anything command
+
 ## AI Documentation & Comments
 
 - [Mintlify](https://mintlify.com/) - AI documentation writer.
@@ -843,6 +853,11 @@ AI assistants for database queries, schema design, and data analysis.
 - [ccusage](https://github.com/ryoppippi/ccusage) - Token and cost reports for Claude Code and other coding agents.
 - [DidItReset](https://diditreset.com) - Free web tracker of verified global OpenAI Codex usage-limit resets, with a 24/48-hour forecast and a personal weekly-reset countdown.
 
+- [clipy](https://github.com/clipy-recorder/clipy) - Clipy is an open-source screen recorder that provides transcripts, key moments, and screenshots to AI coding agents.
+  - Record your screen and talk through your workflow for AI agents
+  - Sets up recording commands and agent integrations with a single CLI command
+  - Supports integration with Claude Code, Codex, Cursor, Windsurf, and OpenCode
+
 ## Open Source Projects
 
 ### AI Models for Code
@@ -1005,6 +1020,11 @@ Tools for searching code semantically, finding examples, and discovering pattern
   - Semantic code search
   - Regular expression support
   - Symbol search
+
+- [spannercg](https://github.com/cloudspannerecosystem/spannercg) - SpannerCG provides a shared enterprise code graph for coding agents served from Google Cloud Spanner.
+  - Serves a shared code graph for an entire team from a single instance
+  - Eliminates local repository indexing and per-repo setup for individual engineers
+  - Provides exact source, call paths, and blast radius in a single call
 
 ## AI-Powered IDE Extensions
 
