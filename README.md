@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **279+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **283+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -602,6 +602,12 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Plain HTTP API and OpenAPI spec too
   - Free plan: 100 screenshots/month, no card
 
+- [DeskDive](https://github.com/lymvista/DeskDive) - Open-source Rust desktop automation binary that provides screen capture and GUI control to coding agents via stdio MCP.
+  - Single stripped Rust binary under 25 MiB
+  - Supports Linux, macOS, and Windows with under 6 ms capture
+  - Provides stdio MCP for coding agents with physical-input pause and local Confirm gates
+  - Licensed under MIT and Apache-2.0
+
 ## AI Code Review & Analysis
 
 - [CodeRabbit](https://coderabbit.ai/) - AI code reviews for PRs.
@@ -648,6 +654,17 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Requires 100% unit coverage and bounded novelty and churn before `ponder verify` exits 0
   - Works with Claude Code, Cursor, Codex, and OpenClaw (`npx @quinnod345/ponder`, `pip install ponder-cli`)
   - Free and open source (MIT)
+
+- [Chorus Review](https://buildwithchorus.com/review) - Code review interface for agentic engineering that places specs, architecture, live previews, and verification beside code changes.
+  - Works with Codex, Claude Code, Copilot CLI, Claude Desktop, and other MCP clients
+  - Displays specs, design references, verification status, and linked pull requests per change request
+  - Supports approving, requesting changes, commenting, and launching agent sessions
+
+- [Whiteboard](https://whiteboard.build/) - Code review tool that pairs AST-based semantic diffs with architecture diagrams, videos, and linked AI agent session traces.
+  - Uses a Rust-based AST diff library that folds unchanged code and filters changes
+  - Agent pushes traces and evidence via the wb CLI or MCP and syncs threads with GitHub
+  - Links requirements, decisions, and diagrams directly to underlying code and prompts
+  - Free for open source and organizations with fewer than 5 people
 
 ## AI Debugging & Error Fixing
 
@@ -1282,6 +1299,12 @@ Direct access to LLMs for building custom coding tools.
   - AI-assisted reviews
   - Free for open source
 
+- [Mirabase](https://github.com/mirabase/mirabase) - Open-source memory and context system that compiles versioned files and knowledge into token-budgeted context packs for AI agents.
+  - Shares one Space across Claude Code, Codex, Cursor, and other MCP clients
+  - Provides a REST API plus TypeScript, Python, and Go SDKs
+  - Licensed under Apache-2.0 for Docker self-hosting or Mirabase Cloud
+  - Reported 82% fewer input tokens on 1,540 LoCoMo questions with 96% of full-context accuracy
+
 ## Community & Resources
 
 ### Blogs & Articles
@@ -1339,4 +1362,4 @@ Maintained by [Priyanshu Mundra](https://github.com/heymundraa).
 
 ---
 
-*Last updated: December 30, 2026*
+*Last updated: December 31, 2026*
