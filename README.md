@@ -2,7 +2,7 @@
 
 > A curated list of AI-powered coding assistants, tools, and resources for enhancing the modern developer experience
 
-🔥 **283+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
+🔥 **284+ AI coding tools** | 🆓 **Free alternatives included** | 📊 **Cost comparisons** | 🚀 **Updated weekly**
 
 ⭐ **Star this repo** to keep up with the AI coding revolution — and if you raise a PR, a ⭐ is greatly appreciated (it helps others discover the list)!
 
@@ -607,6 +607,11 @@ AI agents that can interact with websites, automate UI tasks, and perform web-ba
   - Supports Linux, macOS, and Windows with under 6 ms capture
   - Provides stdio MCP for coding agents with physical-input pause and local Confirm gates
   - Licensed under MIT and Apache-2.0
+
+- [Microsprite](https://microsprite.com/) - Free online sprite editor and pixel art maker with Godot and Phaser export and MCP support.
+  - Animate frame by frame in your browser
+  - Export a GIF, WebP, MP4, PNG, or sprite sheet
+  - AI agents can draw via MCP
 
 ## AI Code Review & Analysis
 
@@ -1362,4 +1367,4 @@ Maintained by [Priyanshu Mundra](https://github.com/heymundraa).
 
 ---
 
-*Last updated: December 31, 2026*
+*Last updated: January 02, 2027*
